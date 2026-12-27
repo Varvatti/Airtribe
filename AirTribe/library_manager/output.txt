@@ -1,0 +1,46 @@
+﻿
+=== 1. Creating Library Items ===
+Book: 'Python Crash Course' by Eric Matthes (ID: B101)
+Magazine: 'National Geographic' - Issue #45 (ID: M202)
+DVD: 'Inception' (148 mins) (ID: D303)
+
+=== 2. Creating Library Members ===
+Member: Alice (ID: MEM001, Max items: 3)
+Member: Bob (ID: MEM002, Max items: 1)
+
+=== 3. Successful Borrowing ===
+Alice successfully borrowed 'Python Crash Course'.
+Alice's borrowed items: ['Python Crash Course']
+
+=== 4. Already-Borrowed Error Handling ===
+Error caught: Cannot borrow 'Python Crash Course': item is already borrowed.
+
+=== 5. Borrowing Limit Error Handling ===
+Bob successfully borrowed 'National Geographic'.
+Error caught: Cannot borrow 'Inception': Bob has reached the borrowing limit of 1 item(s).
+
+=== 6. Invalid Return Error Handling ===
+Error caught: Cannot return 'Inception': Bob did not borrow this item.
+
+=== 7. Polymorphism: Describe & Late Fee for 3 Days ===
+Book: 'Python Crash Course' by Eric Matthes (ID: B101) -> Late fee for 3 days: Rs 6
+Magazine: 'National Geographic' - Issue #45 (ID: M202) -> Late fee for 3 days: Rs 3
+DVD: 'Inception' (148 mins) (ID: D303) -> Late fee for 3 days: Rs 15
+
+=== 8. Successful Return with Late Fee ===
+Alice returned 'Python Crash Course' (3 days late). Late fee: Rs 6
+
+=== 9. Encapsulation Check (Private Attribute Access) ===
+AttributeError caught: 'Book' object has no attribute '__available'
+
+=== 10. Availability Check Using is_available() ===
+'Python Crash Course' -> Available
+'National Geographic' -> Borrowed
+'Inception' -> Available
+
+=== 11. Borrowed Items by Member ===
+Alice's borrowed titles: []
+Bob's borrowed titles: ['National Geographic']
+
+=== 12. Total Library Items ===
+Total items in library (LibraryItem.total_items): 3
