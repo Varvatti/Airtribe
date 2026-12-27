@@ -1,9 +1,3 @@
-"""Console demonstration for the Library Management System.
-
-Demonstrates borrowing, returning, exception handling, polymorphism,
-encapsulation, availability tracking, and class attributes.
-"""
-
 from models import LibraryItem, Book, Magazine, DVD, Member
 
 
@@ -13,7 +7,6 @@ def print_heading(title):
 
 
 def main():
-    """Run all Library Management System demonstration scenarios."""
     # 1. Create one Book, one Magazine, and one DVD
     print_heading("1. Creating Library Items")
     book = Book("Python Crash Course", "B101", "Eric Matthes")
