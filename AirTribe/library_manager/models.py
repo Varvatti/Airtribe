@@ -1,19 +1,7 @@
-"""Models for the Console-Based Library Management System.
-
-Demonstrates core Object-Oriented Programming (OOP) concepts:
-- Abstraction (ABC and @abstractmethod)
-- Inheritance (Book, Magazine, DVD inheriting from LibraryItem)
-- Encapsulation (private attributes with double underscores)
-- Polymorphism (uniform late_fee() and describe() across item types)
-- Class attributes (total_items shared across all LibraryItem instances)
-"""
-
 from abc import ABC, abstractmethod
 
 
 class LibraryItem(ABC):
-    """Abstract base class representing a general item in the library."""
-
     # Class attribute shared across all LibraryItem subclasses
     total_items = 0
 
